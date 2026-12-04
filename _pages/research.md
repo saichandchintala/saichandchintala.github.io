@@ -20,6 +20,8 @@ author_profile: true
 
 "Partisan Identity and Product Demand" - Sai Chand Chintala, Raja Subramanian, Gautham Vadakkepatt
 
+"Retailing Project 1" - (Reject & Resubmit)
+
 <h2> Work in Progress </h2>
 <!-- “Enhanced Market Access to Small-Scale Farmers: Evidence from a Field Experiment in India” - Sai Chand Chintala, Muzeeb Shaik -->
 
