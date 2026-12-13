@@ -22,6 +22,8 @@ author_profile: true
 
 "Retailing Project" - Sai Chand Chintala, Muzeeb Shaik, Sandeep Chandukala (Reject & Resubmit)
 
+"Retailing Project" - Sai Chand Chintala, Gautham Vadakkepatt, Sandeep Chandukala (Revise & Resubmit)
+
 <h2> Work in Progress </h2>
 <!-- “Enhanced Market Access to Small-Scale Farmers: Evidence from a Field Experiment in India” - Sai Chand Chintala, Muzeeb Shaik -->
 
