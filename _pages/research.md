@@ -16,13 +16,13 @@ author_profile: true
 
 “Adoption of Online Grocery Shopping in a Market Dominated by Unorganized Retail: Evidence from India” - Vishal Narayan, Sai Chand Chintala, Vrinda Kadiyali (Revise & Resubmit)
 
-"Firm Stance and Consumer Response" - Raja Subramanian, Sai Chand Chintala, Gautham Vadakkepatt (Revise & Resubmit)
+"Retailing Project" (Title withheld for double-blind review) - Raja Subramanian, Sai Chand Chintala, Gautham Vadakkepatt (Revise & Resubmit)
 
-"Partisan Identity and Product Demand" - Sai Chand Chintala, Raja Subramanian, Gautham Vadakkepatt
+"Retailing Project" (Title withheld for double-blind review) - Sai Chand Chintala, Raja Subramanian, Gautham Vadakkepatt
 
-"Retailing Project" - Sai Chand Chintala, Muzeeb Shaik, Sandeep Chandukala (Reject & Resubmit)
+"Retailing Project" (Title withheld for double-blind review) - Sai Chand Chintala, Muzeeb Shaik, Sandeep Chandukala (Reject & Resubmit)
 
-"Retailing Project" - Sai Chand Chintala, Gautham Vadakkepatt, Sandeep Chandukala (Revise & Resubmit)
+"Retailing Project" (Title withheld for double-blind review) - Sai Chand Chintala, Gautham Vadakkepatt, Sandeep Chandukala (Revise & Resubmit)
 
 <h2> Work in Progress </h2>
 <!-- “Enhanced Market Access to Small-Scale Farmers: Evidence from a Field Experiment in India” - Sai Chand Chintala, Muzeeb Shaik -->
